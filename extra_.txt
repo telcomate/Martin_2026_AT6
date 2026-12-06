@@ -1,0 +1,16 @@
+UserInputValidator
+==================
+
+The class lives in user_input_validator.py.
+
+validate_positive_integers(values)
+    Takes a list of strings. It goes through them one by one, strips any
+    surrounding spaces and keeps a string only if it is made of plain digits
+    and is greater than zero. Each string it keeps is converted to an int.
+    The result is returned as a new list, so the original list is not changed.
+
+    Example: ["4", "abc", "-2", "0", "2.5", " 17 "] returns [4, 17].
+
+display_message(total, valid)
+    Called at the end of validate_positive_integers. It prints one line that
+    says how many of the values were positive integers.
